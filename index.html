@@ -110,9 +110,14 @@
   .benefit b { display: block; font-size: 17.5px; color: var(--navy); }
   .benefit span { color: var(--muted); font-size: 15.5px; }
 
-  .viksit { background: linear-gradient(90deg, #FFF6EC, #F2FAF4); border: 1px solid var(--line); border-left: 6px solid var(--saffron); border-radius: 16px; padding: 26px 28px; margin-top: 34px; }
+  .viksit { display: grid; grid-template-columns: 260px 1fr; gap: 28px; align-items: center; background: linear-gradient(90deg, #FFF6EC, #F2FAF4);
+    border: 1px solid var(--line); border-left: 6px solid var(--saffron); border-radius: 16px; padding: 24px 28px; margin-top: 34px; }
+  .viksit .vb-logo { background: #fff; border-radius: 12px; padding: 14px 16px; box-shadow: 0 6px 18px rgba(11,27,58,.08); }
+  .viksit .vb-logo img { width: 100%; height: auto; }
+  .viksit small { display: block; font-size: 12.5px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--blue); margin-bottom: 6px; }
   .viksit h3 { font-family: "Fraunces", serif; margin: 0 0 8px; font-size: 24px; color: var(--navy); }
   .viksit p { margin: 0; color: var(--muted); }
+  @media (max-width: 700px) { .viksit { grid-template-columns: 1fr; gap: 18px; } .viksit .vb-logo { max-width: 280px; } }
 
   /* ---------- host ---------- */
   .host { background: var(--navy); color: #fff; padding: 0; }
@@ -317,8 +322,12 @@
     </div>
 
     <div class="viksit">
-      <h3>India will be built by its businesses.</h3>
-      <p>India's Viksit Bharat mission aims to make India a developed nation by 2047, its 100th year of independence. That future will be built by founders like you. BIB documents these builders so millions more are inspired to join them.</p>
+      <div class="vb-logo"><img src="img/viksit-bharat.jpg" alt="Viksit Bharat Abhiyan, 1947 to 2047"></div>
+      <div>
+        <small>Building towards Viksit Bharat 2047</small>
+        <h3>India will be built by its businesses.</h3>
+        <p>India's Viksit Bharat mission aims to make India a developed nation by 2047, its 100th year of independence. That future will be built by founders like you. BIB documents these builders so millions more are inspired to join them.</p>
+      </div>
     </div>
   </div>
 </section>
